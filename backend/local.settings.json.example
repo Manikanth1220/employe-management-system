@@ -1,0 +1,15 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "COSMOS_ENDPOINT": "https://YOUR-ACCOUNT.documents.azure.com:443/",
+    "COSMOS_KEY": "SET_LOCALLY_ONLY",
+    "COSMOS_DATABASE": "EmployeeManagementDB",
+    "JWT_SECRET": "REPLACE_WITH_LONG_RANDOM_SECRET",
+    "BLOB_CONNECTION_STRING": "SET_LOCALLY_ONLY",
+    "BLOB_CONTAINER": "employee-resumes",
+    "ADMIN_EMAIL": "admin@example.com",
+    "ADMIN_PASSWORD": "ChangeThisImmediately123!"
+  }
+}

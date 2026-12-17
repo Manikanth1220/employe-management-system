@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Employee Management System</title><link rel="stylesheet" href="styles.css"></head>
+<body><header><div><h1>Employee Management System</h1><p>Secure employee self-service portal · User deletion is Admin-only</p></div><button id="logoutBtn" class="secondary hidden">Logout</button></header>
+<main>
+<section id="authView" class="auth-grid">
+ <form id="loginForm" class="panel"><h2>Sign in</h2><label>Email<input name="email" type="email" required autocomplete="username"></label><label>Password<input name="password" type="password" required autocomplete="current-password"></label><button>Login</button><p id="loginMsg" class="msg"></p></form>
+ <form id="registerForm" class="panel"><h2>Request employee account</h2><label>Full name<input name="name" required></label><label>Email<input name="email" type="email" required></label><label>Department<input name="department"></label><label>Password (10+ characters)<input name="password" type="password" minlength="10" required autocomplete="new-password"></label><button>Submit request</button><p id="registerMsg" class="msg"></p><small>An administrator must approve your request before you can sign in. Admins and managers are created by an administrator.</small></form>
+</section>
+<section id="appView" class="hidden">
+ <div class="welcome panel"><div><h2 id="welcome"></h2><p id="roleLabel"></p></div></div>
+ <nav id="tabs"></nav><div id="content"></div>
+</section>
+</main><footer>Employee data is private. Employees can access only their own profile and documents.</footer>
+<script src="config.js"></script><script src="app.js"></script></body></html>

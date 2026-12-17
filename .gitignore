@@ -1,0 +1,5 @@
+backend/node_modules/
+backend/local.settings.json
+.env
+*.log
+.DS_Store

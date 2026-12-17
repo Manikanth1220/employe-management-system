@@ -1,0 +1,13 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "SQL_CONNECTION_STRING": "Server=tcp:<server>.database.windows.net,1433;Initial Catalog=<database>;Persist Security Info=False;User ID=<user>;Password=<password>;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;",
+    "JWT_SECRET": "<generate-a-random-secret-at-least-32-characters>",
+    "ADMIN_EMAIL": "admin@example.com",
+    "ADMIN_PASSWORD": "<at-least-12-characters>",
+    "BLOB_CONNECTION_STRING": "<optional-blob-connection-string>",
+    "BLOB_CONTAINER": "employee-resumes"
+  }
+}
